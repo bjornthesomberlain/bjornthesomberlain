@@ -9,9 +9,10 @@
                                                                          
  ✧    you can call  me bjørn / velimir or whatever you want 
  
-✧ im 19 yo digital artist
+✧ im a full-time digital artist
+commissions open!
 
-✧ im friendly to pppl that share interests w me, so pls dont be afraid          to interact first
+✧ im friendly to ppl that share interests w me, so pls dont be afraid          to interact first
 
 ✧ im online almost all day 
 but 3 am - 12 pm on my timezone 
@@ -25,7 +26,7 @@ list of my fav things:![2323317_ca089](https://github.com/user-attachments/asset
 
 
 ✧ games n etc:
- stalker, hannibal, 1984,  mafia, metro, hotline miami, postal, metal gear, silent hill, metalocalypse, blood, doom, duke nukem, bayonetta, devil may cry, half-life, portal, dark souls, max payne, witcher(games n books), call of duty, octodad, undertale, deltarune, faust, fight club... and...ughh... um... g$#@shin.... (still cant believe it)
+ stalker, hannibal, 1984,  mafia, metro, hotline miami, postal, metal gear, silent hill, metalocalypse, blood, doom, duke nukem, bayonetta, devil may cry, half-life, portal, dark souls, max payne, witcher(games n books), call of duty, octodad, undertale, deltarune, faust, fight club... and...ughh... um... g$#@shin.... (i still cant believe it)
 
 
 
@@ -37,7 +38,7 @@ list of my fav things:![2323317_ca089](https://github.com/user-attachments/asset
 
 
 ✧ randomly:
-mango...i lov..e.. man..go.... a green one... 
+mango...i lov..e.. mango.... a green one... 
 
 ✧ 
 
