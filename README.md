@@ -9,7 +9,7 @@
                                                                          
  ✧    you can call  me bjørn / velimir or whatever you want 
  
-✧ im a full-time digital artist
+✧ im a full-time digital artist, 
 commissions open!
 
 ✧ im friendly to ppl that share interests w me, so pls dont be afraid          to interact first
